@@ -2,6 +2,10 @@
 
 
 ```sh
+siege -c 100 -r 100 -b http://139.196.5.229:9000/index
+```
+
+```sh
 Transactions:		       10000 hits		//完成10000次处理
 Availability:		      100.00 %			//100.00 % 成功率
 Elapsed time:		       10.56 secs 		//总共使用时间
